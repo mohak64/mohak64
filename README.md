@@ -7,11 +7,11 @@ Backend and AI engineer in Bengaluru, with 3+ years in Java, Python and TypeScri
   <img src="graph-light.svg" alt="897 contributions at Aspora in 2026, on 160 days, in private repositories" width="100%">
 </picture>
 
-<sub>Most of my work is in company repositories, so the graph below this page misses it. These are the daily counts from my work account, <a href="https://github.com/mohak-aspora">@mohak-aspora</a>.</sub>
+<sub>Most of my work is in company repositories, so GitHub's own graph further down misses it. These are the daily counts from my work account, <a href="https://github.com/mohak-aspora">@mohak-aspora</a>.</sub>
 
 ### What I have built
 
-| | | |
+| Where | What | Result |
 | :-- | :-- | :-- |
 | **Aspora** (YC W22) | Digital gold for UAE and UK customers, from zero to live in under 4 months | **40K+** paying users, **$10M+** in assets |
 | | Payments and 56 REST APIs, on Java and Spring Boot | **5M+** requests a month, **99.9%** success |
